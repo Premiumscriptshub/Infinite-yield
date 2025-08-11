@@ -1,0 +1,31 @@
+local player = game:GetService("Players").LocalPlayer
+local gui = Instance.new("ScreenGui")
+gui.ResetOnSpawn = false
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local mainText = Instance.new("TextLabel")
+mainText.Size = UDim2.new(1, 0, 0.2, 0)
+mainText.Position = UDim2.new(0, 0, 0.4, 0)
+mainText.BackgroundTransparency = 1
+mainText.Text = "Premiumscriptshub"
+mainText.Font = Enum.Font.GothamBold
+mainText.TextScaled = true
+mainText.TextColor3 = Color3.fromRGB(255, 255, 255)
+mainText.Parent = gui
+
+local subText = Instance.new("TextLabel")
+subText.Size = UDim2.new(1, 0, 0.1, 0)
+subText.Position = UDim2.new(0, 0, 0.55, 0)
+subText.BackgroundTransparency = 1
+subText.Text = "Made by Xeroscripts"
+subText.Font = Enum.Font.Gotham
+subText.TextScaled = true
+subText.TextColor3 = Color3.fromRGB(200, 200, 200)
+subText.Parent = gui
+
+-- Show for 3 seconds
+wait(3)
+gui:Destroy()
+
+--// Load Infinite Yield after splash
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
